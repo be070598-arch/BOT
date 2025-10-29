@@ -1,0 +1,21 @@
+{
+  "name": "bot-lavagem-dinheiro",
+  "version": "1.0.0",
+  "description": "Sistema de estoque e lavagem de dinheiro para Discord.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "lavagem"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.19.2"
+  }
+}
